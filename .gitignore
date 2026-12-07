@@ -1,0 +1,4 @@
+node_modules
+.vercel
+.env*
+SECRETS-A-METTRE-DANS-VERCEL.txt
